@@ -1,6 +1,6 @@
-# p6m7g8-actions/next-upgrade
+# p6m7g8-actions/p6-next-upgrade
 
-- [p6m7g8-actions/next-upgrade](#p6m7g8-actionsnext-upgrade)
+- [p6m7g8-actions/p6-next-upgrade](#p6m7g8-actionsp6-next-upgrade)
   - [Usage](#usage)
   - [Inputs](#inputs)
 
